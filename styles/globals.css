@@ -13,7 +13,44 @@ html {
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  background-color: #f6f7fb;
+  color: #1e293b;
+}
+
+::selection {
+  background-color: rgba(99, 102, 241, 0.18);
+  color: #1e1b4b;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f6f7fb;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #6366f1, #8b5cf6);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #818cf8, #a78bfa);
+}
+
+/* Orbiting tech chips in the hero 3D scene (see components/Hero.js) */
+@keyframes orbit-spin {
+  from {
+    transform: rotate(var(--start, 0deg));
+  }
+  to {
+    transform: rotate(calc(var(--start, 0deg) + 360deg));
+  }
+}
+
+@keyframes orbit-counter-spin {
+  from {
+    transform: rotate(calc(-1 * var(--start, 0deg)));
+  }
+  to {
+    transform: rotate(calc(-1 * var(--start, 0deg) - 360deg));
+  }
 }
