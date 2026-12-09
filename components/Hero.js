@@ -1,12 +1,12 @@
 import { useRef, useState } from "react";
-import { Mail, MapPin, ArrowRight, Sparkles, ChevronDown } from "lucide-react";
-import { site } from "../lib/data";
+import { Mail, MapPin, ArrowRight, FileText, Linkedin, ChevronDown } from "lucide-react";
+import { site, heroStats } from "../lib/data";
 
 const orbitChips = [
   { label: "React", radius: 150, duration: 22, angle: 0, scale: 1 },
   { label: "Next.js", radius: 150, duration: 22, angle: 60, scale: 0.9 },
   { label: "Node.js", radius: 150, duration: 22, angle: 120, scale: 1 },
-  { label: "NestJS", radius: 150, duration: 22, angle: 180, scale: 0.85 },
+  { label: "Express", radius: 150, duration: 22, angle: 180, scale: 0.85 },
   { label: "PostgreSQL", radius: 150, duration: 22, angle: 240, scale: 0.95 },
   { label: "Docker", radius: 150, duration: 22, angle: 300, scale: 0.85 },
 ];
@@ -63,22 +63,46 @@ export default function Hero() {
               Me contacter
               <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
             </a>
-            <a
-              href="#projects"
-              className="px-7 py-4 rounded-xl font-semibold text-slate-700 bg-white border border-slate-200 shadow-sm hover:bg-slate-50 hover:border-slate-300 transition-all duration-300 hover:-translate-y-0.5"
-            >
-              Voir mes projets
-            </a>
+            {site.cvUrl && (
+              <a
+                href={site.cvUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-7 py-4 rounded-xl font-semibold text-slate-700 bg-white border border-slate-200 shadow-sm hover:bg-slate-50 hover:border-slate-300 transition-all duration-300 flex items-center gap-2 hover:-translate-y-0.5"
+              >
+                <FileText size={18} />
+                Voir mon CV
+              </a>
+            )}
+            {site.linkedinUrl && (
+              <a
+                href={site.linkedinUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+                className="px-4 py-4 rounded-xl text-slate-700 bg-white border border-slate-200 shadow-sm hover:text-[#0a66c2] hover:bg-slate-50 hover:border-slate-300 transition-all duration-300 flex items-center hover:-translate-y-0.5"
+              >
+                <Linkedin size={20} />
+              </a>
+            )}
+          </div>
+
+          <div className="grid grid-cols-3 gap-3 max-w-lg">
+            {heroStats.map((stat) => (
+              <div
+                key={stat.label}
+                className="rounded-xl bg-white/70 border border-slate-200 px-4 py-3 backdrop-blur-sm"
+              >
+                <p className="font-display text-2xl font-bold text-slate-900">{stat.value}</p>
+                <p className="text-xs text-slate-500 leading-snug">{stat.label}</p>
+              </div>
+            ))}
           </div>
 
           <div className="flex flex-wrap items-center gap-6 pt-2 text-slate-500">
             <div className="flex items-center gap-2">
               <MapPin size={18} className="text-indigo-500" />
               <span>{site.location}</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <Sparkles size={18} className="text-violet-500" />
-              <span>Promotion 2025</span>
             </div>
           </div>
         </div>

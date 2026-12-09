@@ -15,11 +15,15 @@ export default function Portfolio() {
     <>
       <Head>
         <title>{`${site.name} — ${site.role}`}</title>
-        <meta name="description" content={site.tagline} />
+        <meta name="description" content={site.metaDescription} />
+        <meta property="og:type" content="website" />
+        <meta property="og:locale" content="fr_FR" />
+        <meta property="og:title" content={`${site.name} — ${site.role}`} />
+        <meta property="og:description" content={site.metaDescription} />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
       </Head>
 
-      <div className="relative min-h-screen text-slate-700">
+      <div className="relative min-h-screen overflow-x-hidden text-slate-700">
         <Background />
         <Navbar />
         <main>

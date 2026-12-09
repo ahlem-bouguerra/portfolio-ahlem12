@@ -9,7 +9,7 @@ export default function Experience() {
         <SectionHeading
           eyebrow="Parcours"
           title="Expérience professionnelle"
-          subtitle="Stages et projets réalisés en entreprise"
+          subtitle="Mon poste actuel, et les stages qui m'y ont menée"
           gradient="from-cyan-600 to-indigo-600"
         />
 
@@ -41,7 +41,19 @@ export default function Experience() {
                           <p className="text-slate-400 text-sm">{exp.location}</p>
                         </div>
                       </div>
-                      <p className="text-slate-600 leading-relaxed mb-5">{exp.description}</p>
+                      <p className={`text-slate-600 leading-relaxed ${exp.highlights ? "mb-3" : "mb-5"}`}>
+                        {exp.description}
+                      </p>
+                      {exp.highlights && (
+                        <ul className="mb-5 space-y-1.5">
+                          {exp.highlights.map((item) => (
+                            <li key={item} className="flex gap-2.5 text-slate-600 leading-relaxed">
+                              <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-400" />
+                              {item}
+                            </li>
+                          ))}
+                        </ul>
+                      )}
                       <div className="flex flex-wrap gap-2">
                         {exp.tech.map((t) => (
                           <span

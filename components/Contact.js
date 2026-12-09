@@ -1,4 +1,4 @@
-import { Mail, Phone, Rocket, ArrowRight, Github, Linkedin } from "lucide-react";
+import { Mail, Phone, Rocket, ArrowRight, Github, Linkedin, FileText } from "lucide-react";
 import Reveal from "./Reveal";
 import TiltCard from "./TiltCard";
 import { site, languages } from "../lib/data";
@@ -14,11 +14,12 @@ export default function Contact() {
                 <Rocket className="w-8 h-8 text-white" />
               </div>
               <h2 className="font-display text-4xl sm:text-5xl font-bold text-slate-900 mb-5">
-                Travaillons ensemble
+                Parlons-en
               </h2>
               <p className="text-lg text-slate-600 mb-10 leading-relaxed max-w-xl mx-auto">
-                Je recherche activement une opportunité de poste Full Stack Junior pour mettre à
-                profit mes compétences et contribuer à des projets concrets. Discutons de votre besoin !
+                Vous cherchez quelqu'un pour construire ou faire évoluer une application web ? Je suis
+                ouverte à de nouvelles opportunités Full Stack. Écrivez-moi par e-mail ou sur LinkedIn,
+                ou appelez-moi directement.
               </p>
 
               <div className="flex flex-wrap justify-center gap-4 mb-10">
@@ -37,6 +38,17 @@ export default function Contact() {
                   <Phone size={20} />
                   {site.phoneDisplay}
                 </a>
+                {site.cvUrl && (
+                  <a
+                    href={site.cvUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="px-8 py-4 rounded-xl font-semibold text-slate-700 bg-white border border-slate-200 shadow-sm hover:bg-slate-50 hover:border-slate-300 transition-all duration-300 flex items-center gap-2 hover:-translate-y-0.5"
+                  >
+                    <FileText size={20} />
+                    Mon CV (PDF)
+                  </a>
+                )}
               </div>
 
               {(site.githubUrl || site.linkedinUrl) && (

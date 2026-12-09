@@ -1,10 +1,10 @@
-import { Braces, Server, Layers, Smartphone, Database, Globe, Settings } from "lucide-react";
+import { Braces, Server, Layers, Smartphone, Database, Globe, Settings, Bot } from "lucide-react";
 import SectionHeading from "./SectionHeading";
 import TiltCard from "./TiltCard";
 import Reveal from "./Reveal";
 import { skills } from "../lib/data";
 
-const icons = { Braces, Server, Layers, Smartphone, Database, Globe, Settings };
+const icons = { Braces, Server, Layers, Smartphone, Database, Globe, Settings, Bot };
 
 export default function Skills() {
   return (
@@ -13,7 +13,7 @@ export default function Skills() {
         <SectionHeading
           eyebrow="Stack technique"
           title="Compétences"
-          subtitle="Les langages, frameworks et outils que j'utilise au quotidien"
+          subtitle="Les technologies que j'utilise sur mes projets, au travail comme en stage"
         />
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 [perspective:1200px]">

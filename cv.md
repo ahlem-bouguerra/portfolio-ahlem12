@@ -1,100 +1,126 @@
-Ahlem Bouguerra
-Jeune diplômée en Développement des Systèmes d'Information (promotion 2025), je
-souhaite mettre à profit mes compétences techniques et mon sens de l'analyse au sein
-d'une entreprise innovante. Passionnée par les technologies du web et les bases de
-données, je suis motivée à contribuer activement à des projets concrets tout en
-développant mes connaissances professionnelles.
-21939809
-ahlembouguerra@outlook.fr
-Sousse, Sidi Bou Ali
-Ahlem Bouguerra — LinkedIn
-COMPÉTENCE
-• Langages de Programmation : Python, Java, C++, Dart, PHP, JavaScript, TypeScript
-• Développement Back-end
-◦ Frameworks & Technologies : Django (Python), Laravel (PHP), Spring Boot (Java), Node.js/Express, NestJS, FastAPI
-◦ Architecture & APIs : RESTful, MVC, microservices, JWT, WebSocket, intégration avec bases de données
-SQL/NoSQL
-◦ ORM & Files d'attente : Prisma, Redis, BullMQ
-• Développement Front-end
-◦ Technologies : React.js, Next.js, TanStack (Router, Query, Start), Vite, Tailwind CSS, shadcn/ui
-◦ Compétences : conception d'interfaces dynamiques, intégration responsive, communication avec API
-• Développement Mobile : Android Studio (Java), Flutter (Dart)
-• Gestion de Base de Données
-◦ SQL : MySQL, PostgreSQL, pgvector (recherche vectorielle)
-◦ NoSQL : MongoDB
-• Intégrations & APIs Externes : Facebook Graph API / Marketing API / Conversions API, OpenAI API, Telegram Bot
-API
-•
-•
-•
-•
-•
-Automatisation & Outils : Playwright (scraping), n8n (workflows), Puppeteer (PDF), ExcelJS, Cloudinary, MinIO
-DevOps : Docker, Docker Compose
-Modélisation de Systèmes : UML
-Méthodologies de Travail : Scrum
-Outils de Développement : GitHub, Git
-• Environnements : IntelliJ, Android Studio, VS Code
-EXPÉRIENCE PROFESSIONNELLE
-Stage professionnel — Société MindCraft2B
-08/2025 – présent,
-Sousse
-Conception et développement d'un ERP pour garages mécaniques : réservation client, gestion parc véhicules, ordres de
-travail, interventions, stocks, achats/ventes, facturation et reporting. Mise en place d'une architecture sécurisée multi-rôles
-(Admin/Garage/Client), automatisation des workflows, traçabilité complète et interfaces web responsives en Express.js +
-Next.js (mobile avec Flutter/React Native en option).
-Autres projets réalisés dans le cadre de ce stage :
-◦ Meta Ads Agent : agent Python (FastAPI) de gestion et d'optimisation automatique de campagnes Meta Ads, surveillance
-des performances en temps réel et alertes Telegram, moteur de règles configurable, gestion multi-comptes, suivi
-incrémental des dépenses, création de créatifs vidéo/carrousel via l'API Marketing (asset_feed_spec, upload et polling de
-statut vidéo), stockage des médias sur MinIO, frontend React (Vite/Tailwind).
-◦ E-Commerce Tunisien : plateforme e-commerce (backoffice admin + storefront) en React/TanStack Router et backend
-Express/Prisma/PostgreSQL : gestion des stocks, codes promo, permissions par rôle, livraison groupée, thème dynamique
-via variables CSS, intégration Facebook Pixel et Conversions API (déduplication, hachage SHA-256), API REST externe
-sécurisée par JWT pour une application tierce de livraison.
-◦ FB Scheduler : outil de planification et publication automatique de posts (photos/vidéos) sur Facebook : backend
-Node.js/Express, base PostgreSQL, interface React, workflow d'automatisation n8n (déclenchement CRON/webhook,
-publication via l'API Graph, gestion des échecs et reprises).
-◦ Ad Data Extractor : outil de scraping automatisé des publicités de la Facebook Ad Library (Node.js/Express +
-Playwright), stockage PostgreSQL/Prisma, dashboard Next.js avec planification des extractions et notation automatique
-des annonces.
-◦ Système de Pointage et Calcul des Honoraires : application de gestion du temps de travail et de la paie, backend
-Express/Prisma/PostgreSQL et frontend TanStack Start (React 19, SSR) + Tailwind/shadcn : pointage entrée/pause/sortiehorodaté, calcul automatique des heures et des salaires, gestion des employés, congés et avances, module de rapports
-(export PDF/Excel), accès filtré par rôle (admin/employé).
-◦ Agent IA Omnicanal : agent de service client basé sur l'IA pour Facebook/Instagram, architecture microservices NestJS
-(webhook-service, moteur IA avec pipeline RAG, dashboard-api, notifications temps réel via WebSocket), PostgreSQL +
-pgvector, Redis/BullMQ pour la gestion des files d'attente, intégration OpenAI, dashboard Next.js pour les agents
-(conversations, catalogue produits, analytics).
-◦ Système de Suivi et de Gestion des Colis : application de suivi de colis avec gestion des transporteurs, backend
-Node.js/Express/Prisma/PostgreSQL et frontend Next.js : création et mise à jour des statuts, import en masse par fichier,
-gestion des retours, alertes sur colis bloqués ou perdus, mise à jour de statut par scan (intégration Colis Express).
-Stage de fin d'étude — Société Vizmerald
-01/2025 – 05/2025, Sousse Technopole
-Développement d'une solution digitale intégrée connectée à Odoo, composée d'un module RH (gestion des employés,
-compétences, formations, affectation intelligente des tâches) et d'un module Qualité (documentation des défauts, validation
-avec traçabilité, visualisation avancée, KPIs en temps réel, QR code). Architecture technique : Django (backend), Next.js
-(frontend), PostgreSQL et MongoDB (bases de données), avec intégration fluide à l'ERP Odoo.
-Stage de perfectionnement — CYBERSHIELD
-01/2024 – 02/2024, Khzema, Sousse
-Développement d'une application web e-commerce permettant aux utilisateurs de passer des commandes en ligne, avec
-gestion dynamique des produits et connexion à une base de données MySQL. Réalisation du frontend en React et du
-backend en PHP.
-Stage d'initiation — CYBERSHIELD
-01/2023 – 02/2023, Khzema, Sousse
-Développement d'un site web en HTML/CSS et initiation à JavaScript dans le cadre d'une formation.
-FORMATION
-• Hackathon en Java
-◦ Développement d'une application de gestion de bibliothèque pour notre faculté.
-• Formation Développement Web MERN Stack
-◦ Orange Digital Center Club ISET KAIROUAN
-• Formation Développement Mobile avec FLUTTER
-◦ Orange Digital Center Club ISET KAIROUAN
-LANGUE
-• Arabe
-• Français
-• Anglais
-EDUCATION
-• Licence en Technologie Informatique — ISET KAIROUAN
-◦ 2022 – 2025 / mention Bien
-• Baccalauréat en Sciences Expérimentales (2022)
-◦ Lycée Sidi Bou Ali, Sousse / mention Assez Bien
+# Ahlem Bouguerra — Développeuse Full Stack
+
+Sousse, Sidi Bou Ali — Tunisie · +216 50 441 465 · ahlembouguerra12@gmail.com
+linkedin.com/in/ahlem-bouguerra-a90493331
+
+## Profil
+
+Développeuse Full Stack diplômée en Développement des Systèmes d'Information, avec une expérience
+professionnelle depuis août 2025 dans la conception et le développement d'applications web. Je travaille
+principalement avec React, Next.js, Node.js, Express et PostgreSQL. J'ai contribué à des projets en
+production couvrant la gestion métier, le e-commerce, l'automatisation et l'intégration de solutions
+d'intelligence artificielle.
+
+## Compétences techniques
+
+- **Langages :** JavaScript, Python, Dart
+- **Front-end :** React, Next.js, HTML, CSS
+- **Back-end :** Node.js, Express.js, Django, FastAPI
+- **Bases de données :** PostgreSQL, MySQL, MongoDB, pgvector
+- **Outils et technologies :** Prisma, Redis, BullMQ, Docker, Linux, Git, WebSockets, n8n
+- **IA et intégrations :** API OpenAI, pipeline RAG, Facebook Graph API, Telegram Bot API, Playwright
+
+## Expérience professionnelle
+
+### Développeuse Full Stack — MindCraft2B, Sousse · 08/2025 – Aujourd'hui
+
+Conception, développement et évolution d'applications web de gestion, de l'architecture au déploiement en production.
+
+- Développement d'interfaces et de fonctionnalités web avec React et Next.js.
+- Conception d'API et de services back-end avec Node.js et Express.js.
+- Modélisation et gestion des données avec Prisma et PostgreSQL.
+- Déploiement et exploitation d'applications sur VPS Linux, avec pipeline CI/CD.
+
+## Projets principaux
+
+### Agent IA omnicanal de service client — En production
+
+Agent conversationnel pour Facebook et Instagram. Intègre les messages entrants, recherche des informations
+dans un catalogue produits et assiste les agents via un tableau de bord. Architecture organisée autour de
+webhooks, d'un moteur IA avec pipeline RAG, de notifications temps réel et de files de tâches.
+*Technologies : Node.js, Express, PostgreSQL, pgvector, Redis, BullMQ, OpenAI API, Next.js, WebSockets*
+
+### ERP pour garages mécaniques — En production
+
+Application de gestion pour ateliers : réservations clients, parc de véhicules, ordres de travail,
+interventions, stocks, achats, ventes, facturation et reporting. Gestion des accès par rôles
+(administrateur, garage, client) et automatisation des workflows.
+*Technologies : Node.js, Express.js, Next.js, Prisma, PostgreSQL*
+
+### Système de pointage et de calcul des honoraires — En production
+
+Gestion du temps de travail et de la paie : pointage des entrées, pauses et sorties, calcul des heures et
+salaires, gestion des employés, congés et avances. Rapports exportables en PDF et Excel, avec accès selon
+les rôles. Déploiements avec bascule de version et rollback en cas d'échec.
+*Technologies : Express.js, Next.js, Prisma, PostgreSQL*
+
+### E-commerce tunisien — En production
+
+Plateforme e-commerce multi-boutiques permettant de gérer plusieurs magasins depuis une interface
+centralisée, avec création automatisée de nouvelles boutiques.
+
+- Gestion des commandes, des stocks et des paniers abandonnés.
+- Gestion des utilisateurs, des permissions et de la personnalisation des boutiques.
+- Suivi des ventes, de la rentabilité et des paiements des transporteurs.
+- Intégration des outils Meta pour le suivi des campagnes publicitaires.
+- Amélioration de la vitesse de chargement des pages.
+- Développement d'une API pour connecter une application de livraison.
+- Déploiement et maintenance sur serveur Linux.
+
+*Technologies : React, Node.js, Express.js, Prisma, PostgreSQL, Facebook Pixel, Conversions API*
+
+### Meta Ads Agent — En production
+
+Agent d'optimisation de campagnes Meta Ads : surveillance des performances, alertes Telegram, règles
+configurables, gestion multi-comptes et suivi incrémental des dépenses. Génération de créations vidéo et
+carrousel via l'API Marketing ; stockage des médias sur MinIO.
+*Technologies : Python, FastAPI, React, Telegram Bot API, Meta Marketing API, MinIO*
+
+### Système de suivi et de gestion des colis
+
+Application de suivi multi-transporteurs : création et mise à jour des statuts, import en masse, gestion des
+retours, alertes sur les colis bloqués ou perdus et mise à jour par scan avec intégration Colis Express.
+*Technologies : Node.js, Express.js, Prisma, PostgreSQL, Next.js*
+
+## Autres projets
+
+### Ad Data Extractor — En production
+
+Outil d'extraction automatisée des publicités de la Facebook Ad Library. Collecte avec Playwright, stockage
+des données et tableau de bord avec planification des extractions et notation automatique des annonces.
+*Technologies : Node.js, Express.js, Playwright, PostgreSQL, Prisma, Next.js*
+
+### FB Scheduler — En production
+
+Outil de planification et de publication automatique de publications Facebook (photos et vidéos), avec
+automatisation par tâches CRON et webhooks, intégration à l'API Graph et gestion des échecs et nouvelles
+tentatives.
+*Technologies : Node.js, Express.js, PostgreSQL, React, n8n, Facebook Graph API*
+
+## Formation
+
+- **Licence en Technologie de l'Informatique** — Développement des Systèmes d'Information
+  ISET Kairouan · 2022 – 2025 · Mention Bien
+- **Baccalauréat** — Sciences expérimentales
+  Lycée Sidi Bou Ali, Sousse · 2022 · Mention Assez Bien
+
+## Stages et projets académiques
+
+- **Stage de fin d'études — Vizmerald** · 01/2025 – 05/2025 · Sousse Technopole
+  Solution digitale connectée à Odoo : module RH (employés, compétences, formations et affectation des
+  tâches) et module Qualité (documentation et validation des défauts, visualisation, indicateurs KPI et QR code).
+- **Stage de perfectionnement — CYBERSHIELD** · 01/2024 – 02/2024 · Sousse
+  Application e-commerce avec commandes en ligne, gestion dynamique des produits et base MySQL.
+  Front-end React et back-end PHP.
+- **Stage d'initiation — CYBERSHIELD** · 01/2023 – 02/2023 · Sousse
+  Site web avec HTML et CSS et initiation à JavaScript.
+- **Projet académique** — Hackathon Java : application de gestion de bibliothèque pour la faculté.
+
+## Formations complémentaires
+
+- Développement web MERN Stack — Orange Digital Center, Club ISET Kairouan
+- Développement mobile Flutter — Orange Digital Center, Club ISET Kairouan
+
+## Langues
+
+Arabe : langue maternelle · Français : courant · Anglais : intermédiaire
